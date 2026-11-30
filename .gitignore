@@ -1,1 +1,16 @@
-.spyproject/ 
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Spyder settings
+.spyproject/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Local secrets
+.env
